@@ -56,6 +56,9 @@
     text-align: center;
     color: var(--color-light);
 }
+.submit-button:hover {
+    background-color: var(--color-dark);
+}
 
 /* Checkbox revealed information */
   #checkbox-confirmation, .confirmation {

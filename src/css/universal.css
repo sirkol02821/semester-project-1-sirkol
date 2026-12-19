@@ -84,6 +84,9 @@ main h1 {
 .button a{
   color: var(--color-light);
 }
+.button:hover {
+  background-color: var(--color-dark);
+}
 .focus {
   font-size: 1.5rem;
 }
@@ -125,4 +128,15 @@ main h1 {
   background: black;
   opacity: 0.3;
   box-shadow: 0px 0px 10px 10px var(--color-light) inset;
+}
+
+/* Under development page */
+.placeholder {
+  text-align: center;
+}
+.placeholder ul {
+    width: fit-content;
+    margin: 0 auto;
+    padding-left: 1.5rem;
+    text-align: left;
 }

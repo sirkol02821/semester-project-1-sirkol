@@ -42,6 +42,9 @@
     text-align: center;
     color: var(--color-light);
 }
+.signup-button:hover {
+    background-color: var(--color-dark);
+}
 
 .newsletter {
     max-width: 500px;

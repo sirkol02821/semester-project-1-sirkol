@@ -45,6 +45,10 @@ nav a {
   color: var(--color-dark);
 }
 
+nav a:hover {
+  color: var(--color-logo);
+}
+
 
 footer {
   background-color: var(--color-dark);
@@ -62,6 +66,10 @@ footer li{
 
 footer a {
   color: var(--color-light);
+}
+
+footer a:hover {
+  color: var(--color-logo);
 }
 
 footer .container {
