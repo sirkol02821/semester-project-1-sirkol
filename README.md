@@ -43,7 +43,13 @@ Open `index.html` in your browser or use the Live Server extension in Visual Stu
 ## Technical Considerations
 - JavaScript was not permitted for this project, so the header and footer were written directly into each HTML page rather than generated dynamically.
 
-## Author
+## Contributing
+This project was developed as an individual course assignment. Suggestions and feedback are welcome through GitHub Issues.
+
+## Contact
 Siri Kolset
 
 [GitHub Profile](https://github.com/sirkol02821)
+
+## Acknowledgements
+- Noroff School of Technology and Digital Media for the project assignment.
